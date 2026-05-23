@@ -7,7 +7,10 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Smart Bookmarks | Your Premium Link Hub",
-  description: "A fast, beautifully designed, real-time bookmark manager built with Next.js 15, Supabase, and Framer Motion.",
+  description: "A fast, beautifully designed, real-time bookmark manager built with Next.js 15, Supabase, and Framer Motion."
+};
+
+export const viewport = {
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#ffffff" },
     { media: "(prefers-color-scheme: dark)", color: "#000000" }
